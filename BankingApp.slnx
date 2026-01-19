@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BankingApp/BankingApp.csproj" />
+  <Project Path="BankingAppTests/BankingAppTests.csproj" Id="f9d86b75-a388-4e5c-996e-243bc62d2e8d" />
+</Solution>
